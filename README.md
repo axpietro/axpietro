@@ -1,8 +1,10 @@
 <img src="assets/hero.svg" width="100%" alt="Artur Pietro: marketing e tecnologia. Belo Horizonte, MG">
 
-Trabalho com mídia paga e performance e estudo Ciência da Computação. Gosto do ponto em que os dois se encontram: anúncio, site, rastreamento, dados e automação.
+**Mídia Paga · Performance Marketing · Data-Driven · E-commerce · Digital Analytics · GA4 · GTM · MarTech · Inteligência Artificial**
 
-<img src="assets/dual.svg" width="100%" alt="Marketing: Google, Meta e TikTok Ads, e-commerce, leads, criativos, GA4. Tecnologia: Ciência da Computação, sites, GTM, programação, SQL, automação e IA">
+Analista de Mídia Paga e Performance e graduando em Ciência da Computação, atuando na interseção entre Marketing, Dados e Tecnologia.
+
+<img src="assets/dual.svg" width="100%" alt="Marketing: performance, growth, mídia paga, CRO, e-commerce. MarTech e dados: GA4, GTM, tracking, atribuição, IA, automação, AWS">
 
 <img src="assets/terminal.svg" width="100%" alt="Terminal com a minha stack de marketing e tecnologia">
 
@@ -16,16 +18,20 @@ Trabalho com mídia paga e performance e estudo Ciência da Computação. Gosto 
 
 <img src="assets/bastidores.svg" width="100%" alt="Rastreamento com Google Tag Manager, formulário para planilha, publicação na HostGator e SEO local">
 
-## Do anúncio ao lead
+## Full funnel
 
-<img src="assets/flow.svg" width="100%" alt="Anúncio, clique, landing page, WhatsApp, lead">
+<img src="assets/flow.svg" width="100%" alt="Ad Tech, landing page, tracking, lead e CRM, receita">
 
 ## Ferramentas e estudos
 
-<img src="assets/stack.svg" width="100%" alt="Google Ads, Meta Ads, TikTok Ads, GA4, Google Tag Manager, SQL, automação e IA">
+<img src="assets/stack.svg" width="100%" alt="Plataformas de mídia e ferramentas de MarTech, analytics e IA">
 
 ## Trajetória
 
-<img src="assets/jornada.svg" width="100%" alt="Agência, autônomo, treinamentos, e-commerce e o próximo passo: marketing, dados e código">
+<img src="assets/jornada.svg" width="100%" alt="SB Digital, Vanguarda, Grupo Luiza Barcelos e Ciência da Computação na Dom Helder">
+
+## Certificações
+
+<img src="assets/certificacoes.svg" width="100%" alt="AWS Cloud Architecting e Cloud Foundations, Google Ads Pesquisa e Shopping, Gemini, G4 e Storytelling pela University of Chicago">
 
 <a href="https://www.linkedin.com/in/arturpietro/"><img src="assets/contato.svg" width="100%" alt="Falar comigo no LinkedIn"></a>
