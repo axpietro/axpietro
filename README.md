@@ -1,43 +1,20 @@
-# Olá, eu sou o Artur 👋
+<img src="assets/hero.svg" width="100%" alt="Artur Pietro: mídia paga e performance. Belo Horizonte, MG">
 
-Trabalho com **mídia paga e performance** e estudo **Ciência da Computação**. Uso o GitHub para aprender na prática como dados, automação e IA podem melhorar o marketing.
+<img src="assets/flow.svg" width="100%" alt="Do anúncio ao lead: anúncio, clique, landing page, WhatsApp, lead">
 
-📍 Belo Horizonte, MG · 💼 Analista de Mídia e Performance · 🎓 Formação prevista para 2028
-
-## Com o que trabalho
-
-Google Ads · Meta Ads · TikTok Ads · GA4
-
-## O que estou aprendendo
-
-Programação, SQL e automação de marketing com IA.
+<img src="assets/stack.svg" width="100%" alt="Google Ads, Meta Ads, TikTok Ads, GA4, Google Tag Manager, SQL, automação e IA">
 
 ## Projetos em destaque
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/axpietro/desentupidora-parceirao"><img src="https://raw.githubusercontent.com/axpietro/desentupidora-parceirao/main/.github/img/desktop.webp" alt="Desentupidora Parceirão"></a>
-<h3><a href="https://github.com/axpietro/desentupidora-parceirao">Desentupidora Parceirão</a></h3>
-<p>Landing page com foco em WhatsApp, SEO local e performance.</p>
-<p><a href="https://desentupidoraparceiraobh.com.br/">Ver site no ar</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/axpietro/multiservicos-ebenezer"><img src="https://raw.githubusercontent.com/axpietro/multiservicos-ebenezer/main/.github/img/desktop.webp" alt="Pró Hidráulica Ebenezer"></a>
-<h3><a href="https://github.com/axpietro/multiservicos-ebenezer">Pró Hidráulica Ebenezer</a></h3>
-<p>Landing page com WhatsApp e ligação, SEO local e Google Tag Manager.</p>
-<p><a href="https://multiservicosebenezer.com.br/">Ver site no ar</a></p>
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center" valign="top">
-<a href="https://abtsadvogadas.com.br/"><img src="img/abts.webp" width="50%" alt="ABTS Advogadas"></a>
-<h3><a href="https://abtsadvogadas.com.br/">ABTS Advogadas</a></h3>
-<p>Site de escritório de advocacia: 16 páginas, formulário integrado a planilha e Google Tag Manager.</p>
-<p><a href="https://abtsadvogadas.com.br/">Ver site no ar</a></p>
-</td>
-</tr>
-</table>
+<a href="https://desentupidoraparceiraobh.com.br/"><img src="assets/parceirao.svg" width="100%" alt="Desentupidora Parceirão: landing page com foco em WhatsApp, SEO local e performance"></a>
+
+<a href="https://multiservicosebenezer.com.br/"><img src="assets/ebenezer.svg" width="100%" alt="Pró Hidráulica Ebenezer: landing page com WhatsApp e ligação, SEO local e Google Tag Manager"></a>
+
+<a href="https://abtsadvogadas.com.br/"><img src="assets/abts.svg" width="100%" alt="ABTS Advogadas: site de advocacia com 16 páginas, formulário integrado a planilha e Google Tag Manager"></a>
+
+## Sobre
+
+Trabalho com mídia paga e performance e estudo Ciência da Computação. Uso o GitHub para aprender na prática como dados, automação e IA podem melhorar o marketing.
 
 ## Contato
 
