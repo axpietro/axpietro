@@ -30,16 +30,11 @@ Programação, SQL e automação de marketing com IA.
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://abtsadvogadas.com.br/"><img src="img/abts.webp" alt="ABTS Advogadas"></a>
+<td colspan="2" align="center" valign="top">
+<a href="https://abtsadvogadas.com.br/"><img src="img/abts.webp" width="50%" alt="ABTS Advogadas"></a>
 <h3><a href="https://abtsadvogadas.com.br/">ABTS Advogadas</a></h3>
 <p>Site de escritório de advocacia: 16 páginas, formulário integrado a planilha e Google Tag Manager.</p>
 <p><a href="https://abtsadvogadas.com.br/">Ver site no ar</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/axpietro/martech-ai-portfolio">MarTech AI</a></h3>
-<p>Plataforma de marketing B2B com painel, leads, atribuição e agente de IA (dados fictícios).</p>
-<p><a href="https://github.com/axpietro/martech-ai-portfolio">Ver repositório</a></p>
 </td>
 </tr>
 </table>
